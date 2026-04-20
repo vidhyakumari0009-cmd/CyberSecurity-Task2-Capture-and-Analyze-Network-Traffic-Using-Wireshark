@@ -1,4 +1,4 @@
-# FUTURE_CS_05 - Wireshark Traffic Analysis
+## Wireshark Traffic Analysis
 
 ## Objective
 Capture and analyze network packets using Wireshark.
